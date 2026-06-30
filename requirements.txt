@@ -1,0 +1,9 @@
+# 示例脚本需要的核心依赖 (使用 CLIP 模型)
+torch>=1.10.0
+torchvision>=0.11.0
+numpy>=1.24.4
+Pillow>=8.0.0
+requests>=2.25.0
+transformers>=4.28.0
+accelerate>=0.19.0
+scipy>=1.10.0
